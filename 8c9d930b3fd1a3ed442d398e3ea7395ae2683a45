@@ -1,0 +1,45 @@
+package.json
+  5ff8cc202a4d3134 4
+app/index.tsx
+  5ff8cc202a4d3134 1-334
+app/(tabs)/chats.tsx
+  5ff8cc202a4d3134 1-306
+app/(tabs)/index.tsx
+  5ff8cc202a4d3134 1-605
+data/mockData.ts
+  5ff8cc202a4d3134 1-327
+app/_layout.tsx
+  5ff8cc202a4d3134 1-36
+app/(tabs)/_layout.tsx
+  5ff8cc202a4d3134 1-83
+constants/theme.ts
+  5ff8cc202a4d3134 1-55
+app.json
+  5ff8cc202a4d3134 8-9,14,22
+app/(tabs)/saved.tsx
+  5ff8cc202a4d3134 1-70
+app/(tabs)/profile.tsx
+  5ff8cc202a4d3134 1-450
+app/job/[id].tsx
+  5ff8cc202a4d3134 1-448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.4",
+  "base_commit_sha": "8c9d930b3fd1a3ed442d398e3ea7395ae2683a45",
+  "prompts": {
+    "5ff8cc202a4d3134": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a2a1d42-70f5-4008-8f92-ed6f3ccfecb7",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Enes Poyraz <epoyraz.eth@googlemail.com>",
+      "messages": [],
+      "total_additions": 2917,
+      "total_deletions": 202,
+      "accepted_lines": 2719,
+      "overriden_lines": 0
+    }
+  }
+}
